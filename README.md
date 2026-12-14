@@ -1,2 +1,2 @@
 # UniWa-C-C-Projects
-This repository contains my University Projects in C/C++ lectures from the first and the second year of my studies!
+This repository contains my University Projects in C/C++ lectures from the first and second year of my studies in Informatics & Computer Engineering in University of West Attica. A great amount are just practice programs during my first year and the rest of them are real projects including Data Structures studies from the second year of studies. Thank you for stopping by and for your time, more coming soon:)
